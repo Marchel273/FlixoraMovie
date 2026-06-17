@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">flixora</string>
+    <string name="gambar">Gambar %1$s</string>
+    <string name="error">Gagal Memuat data.. Koneksi error.</string>
+    <string name="try_again">Coba Lagi</string>
+    <string name="profil">Profil</string>
+    <string name="tutup">Tutup</string>
+    <string name="logout">Logout</string>
+    <string name="tambah_movie">Tambah Movies</string>
+    <string name="nama">Nama</string>
+    <string name="genre">Genre</string>
+    <string name="batal">Batal</string>
+    <string name="simpan">Simpan</string>
+    <string name="hapus">Hapus</string>
+    <string name="dialog_hapus">Yakin ingin menghapus data ini?</string>
+    <string name="login_required">Login Terlebih dahulu</string>
+</resources>
